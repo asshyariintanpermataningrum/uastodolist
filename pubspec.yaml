@@ -1,0 +1,42 @@
+name: uas2
+description: "A new Flutter project."
+
+# Prevent the package from being accidentally published to pub.dev.
+publish_to: 'none'  # Remove this line if you want to publish to pub.dev
+
+# Versioning information for your application.
+version: 1.0.0+1
+
+# Environment SDK constraint
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase dependencies
+  firebase_core: ^2.10.0  # Firebase core for Flutter Web
+  firebase_auth: ^4.6.1  # Firebase Auth
+  firebase_auth_web: ^5.8.13  # Firebase Auth Web
+  cloud_firestore: ^4.7.0  # Cloud Firestore for Flutter Web
+  cloud_firestore_web: ^3.12.5  # Cloud Firestore Web (Updated version)
+
+  # Other dependencies
+  provider: ^6.0.1
+  google_sign_in: ^6.1.0
+  intl: ^0.17.0  # Ensure compatibility with Firebase
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting configuration to encourage good coding practices
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # You can add assets (like images) in this section if needed
+  # assets:
+  #   - assets/images/
